@@ -1,0 +1,26 @@
+# Only allow the distributable configuration and source files.
+/*
+!/.gitignore
+!/README.md
+!/config.yaml
+!/manifest.json
+!/OrreryTaskbar.ps1
+!/OrreryWatcher.cs
+!/install.ps1
+!/sync.bat
+!/layouts/
+!/themes/
+!/widgets/
+/layouts/*
+!/layouts/orrery.qml
+/themes/*
+!/themes/orrery.qml
+/widgets/**
+!/widgets/*/
+!/widgets/*/*.qml
+!/widgets/*/qmldir
+!/widgets/OrreryHub/Tones.js
+!/widgets/amnweb.controlcenter/manifest.json
+!/widgets/amnweb.controlcenter/GatewayLatency.cs
+!/widgets/OrreryTasks/RestoreWindow.cs
+!/widgets/OrreryTray/WeChatMenu.cs
